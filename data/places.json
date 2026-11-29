@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "전국 5살 아이 나들이·공연·축제·신상 가이드",
-    "lastUpdated": "2026-11-28",
+    "lastUpdated": "2026-11-29",
     "targetAgeNote": "5세(만 4~5세) 중심 · 전 연령 필터 지원",
     "totalCount": 308,
     "liveKopisCount": 240
@@ -2444,7 +2444,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306844_261118_145926.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://playticket.co.kr/nav/detail.html?idx=4789",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -2480,7 +2480,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306846_261118_150351.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://playticket.co.kr/nav/detail.html?idx=4790",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -2517,80 +2517,8 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306166_261111_164153.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/64795",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF303646",
-      "title": "도란도란 이야기보따리 [목포]",
-      "category": "공연·연극·뮤지컬",
-      "region": "전라·광주",
-      "subRegion": "전남광주통합",
-      "address": "전남광주통합특별시 목포시민문화체육센터",
-      "priceTier": "무료",
-      "priceMin": 0,
-      "priceText": "전석무료",
-      "ageGroups": [
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "48개월 이상 · 러닝타임 1시간",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "목포시민문화체육센터 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.11.28 ~ 2026.11.28",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "S",
-      "valueReason": "무료 관람 가능한 전라·광주 아동 복합",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 복합",
-        "공연시간: 토요일(11:30,14:30)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303646_261016_153053.png",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=1&p_idx=14111",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF305905",
-      "title": "산타마을의 루돌프와 산타클로스 [광주]",
-      "category": "공연·연극·뮤지컬",
-      "region": "전라·광주",
-      "subRegion": "전남광주통합",
-      "address": "전남광주통합특별시 광주디자인센터",
-      "priceTier": "무료",
-      "priceMin": 0,
-      "priceText": "예매처 가격 확인",
-      "ageGroups": [
-        "영아 (0~2세)",
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "전체 관람가",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "광주디자인센터 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.12.06 ~ 2026.12.06",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "S",
-      "valueReason": "무료 관람 가능한 전라·광주 아동 뮤지컬",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연예정)",
-        "장르: 뮤지컬"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305905_261110_095656.png",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20Id=PF305905",
-      "updatedAt": "2026-11-28",
-      "isNew": true,
       "isLiveApi": true
     },
     {
@@ -2625,81 +2553,8 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306134_261111_151554.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://cy.moonhwain.net/?p_idx=88",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF305978",
-      "title": "세상에서 가장 신기한 마술 [과천]",
-      "category": "공연·연극·뮤지컬",
-      "region": "경기",
-      "subRegion": "경기",
-      "address": "경기도 과천시민회관",
-      "priceTier": "무료",
-      "priceMin": 0,
-      "priceText": "예매처 가격 확인",
-      "ageGroups": [
-        "영아 (0~2세)",
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "전체 관람가",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "과천시민회관 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.12.12 ~ 2026.12.12",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "S",
-      "valueReason": "무료 관람 가능한 경기 아동 서커스/마술",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연예정)",
-        "장르: 서커스/마술"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305978_261110_140935.gif",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20Id=PF305978",
-      "updatedAt": "2026-11-28",
-      "isNew": true,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF306838",
-      "title": "쌍룡전설: 사라진 여의주 [김제]",
-      "category": "공연·연극·뮤지컬",
-      "region": "전라·광주",
-      "subRegion": "전북",
-      "address": "전북특별자치도 김제문화예술회관",
-      "priceTier": "무료",
-      "priceMin": 0,
-      "priceText": "전석무료",
-      "ageGroups": [
-        "영아 (0~2세)",
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "24개월 이상 · 러닝타임 1시간",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "김제문화예술회관 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.11.28 ~ 2026.11.28",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "S",
-      "valueReason": "무료 관람 가능한 전라·광주 아동 연극",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 연극",
-        "공연시간: 토요일(15:00)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306838_261118_144502.jpg",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "http://www.ticketlink.co.kr/product/66653",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -2735,7 +2590,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307247_261123_154245.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://sdtt.moonhwain.kr/rsvc/rsv_pm.html?b_id=sdtt&p_idx=724",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -2771,7 +2626,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307348_261124_134651.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67317",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -2808,45 +2663,8 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306055_261111_113524.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.ulsan.go.kr/ucac/art/page.do?mnu_code=mnu001002",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF305570",
-      "title": "빨간 사과가 먹고 싶다면 [군산]",
-      "category": "공연·연극·뮤지컬",
-      "region": "전라·광주",
-      "subRegion": "전북",
-      "address": "전북특별자치도 군산예술의전당",
-      "priceTier": "1만원 이하",
-      "priceMin": 5000,
-      "priceText": "전석 5,000원",
-      "ageGroups": [
-        "영아 (0~2세)",
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "24개월 이상 · 러닝타임 1시간",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "군산예술의전당 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.11.28 ~ 2026.11.28",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "S",
-      "valueReason": "최저 5,000원대(KOPIS 공식 등록)로 즐기는 전라·광주 아동 뮤지컬",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 뮤지컬",
-        "공연시간: 토요일(11:00,14:00)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305570_261105_135946.jpg",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "http://www.ticketlink.co.kr/product/66749",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -2881,7 +2699,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307097_261120_141601.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016761",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -2918,7 +2736,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307554_261126_144226.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1783879",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -2955,7 +2773,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305419_261104_114211.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1764823",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -2992,7 +2810,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307555_261126_144534.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1783890",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3029,7 +2847,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304429_261026_130909.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1757324",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3066,20 +2884,20 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303690_261019_112628.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1752940",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
     {
-      "id": "kopis_PF303580",
-      "title": "호두까기 인형 [증평]",
+      "id": "kopis_PF303002",
+      "title": "호두까기인형 [부산 기장]",
       "category": "공연·연극·뮤지컬",
-      "region": "충청·세종·대전",
-      "subRegion": "충청북",
-      "address": "충청북도 증평문화회관",
+      "region": "경상·부산·대구",
+      "subRegion": "부산",
+      "address": "부산광역시 기장군청",
       "priceTier": "1만원 이하",
       "priceMin": 9900,
-      "priceText": "현장판매 14,900원, 사전예약 9,900원",
+      "priceText": "네이버 1인권 판매석 14,900원, 네이버 특가 판매석 9,900원",
       "ageGroups": [
         "영아 (0~2세)",
         "유아 (3~5세)",
@@ -3088,23 +2906,23 @@
       "ageDetail": "전체 관람가 · 러닝타임 50분",
       "suitableFor5": true,
       "parkingType": "유료 주차",
-      "parkingDetail": "증평문화회관 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "parkingDetail": "기장군청 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
       "environment": "실내",
-      "periodOrHours": "2026.11.28 ~ 2026.11.28",
+      "periodOrHours": "2026.12.12 ~ 2026.12.12",
       "reservation": "사전예약 필수",
       "reservationDetail": "KOPIS 연계 예매처 사전예매",
       "valueGrade": "S",
-      "valueReason": "최저 9,900원대(KOPIS 공식 등록)로 즐기는 충청·세종·대전 아동 뮤지컬",
+      "valueReason": "최저 9,900원대(KOPIS 공식 등록)로 즐기는 경상·부산·대구 아동 뮤지컬",
       "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
+        "KOPIS 실시간 등록 (공연예정)",
         "장르: 뮤지컬",
         "공연시간: 토요일(11:30,14:00)"
       ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303580_261016_131806.png",
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303002_261012_155247.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "https://booking.naver.com/booking/12/bizes/1743341",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
+      "sourceUrl": "https://booking.naver.com/booking/12/bizes/1751245",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
       "isLiveApi": true
     },
     {
@@ -3140,7 +2958,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305875_261109_164944.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1768915",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3177,7 +2995,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305384_261104_103133.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1768921",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3214,7 +3032,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303892_261020_134625.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1755638",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3251,7 +3069,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306429_261113_165838.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1754268",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3281,15 +3099,15 @@
       "valueGrade": "S",
       "valueReason": "최저 10,000원대(KOPIS 공식 등록)로 즐기는 경상·부산·대구 아동 서양음악(클래식)",
       "highlights": [
-        "KOPIS 실시간 등록 (공연예정)",
+        "KOPIS 실시간 등록 (공연중)",
         "장르: 서양음악(클래식)",
         "공연시간: 일요일(16:00)"
       ],
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304795_261029_110450.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://ticket.yes24.com/Perf/60807",
-      "updatedAt": "2026-11-28",
-      "isNew": true,
+      "updatedAt": "2026-11-29",
+      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -3325,7 +3143,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303271_261014_105609.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66239",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3361,7 +3179,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303939_261120_144921.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015056",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3398,7 +3216,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305877_261109_165327.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016029",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3434,44 +3252,8 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306663_261117_105006.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016470",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF304734",
-      "title": "미씽 크리스마스: 크리스마스가 실종됐다! [광주]",
-      "category": "공연·연극·뮤지컬",
-      "region": "전라·광주",
-      "subRegion": "전남광주통합",
-      "address": "전남광주통합특별시 광산문화예술회관",
-      "priceTier": "1만원 이하",
-      "priceMin": 10000,
-      "priceText": "전석 10,000원",
-      "ageGroups": [
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "만 5세 이상 · 러닝타임 1시간",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "광산문화예술회관 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.11.28 ~ 2026.11.28",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "S",
-      "valueReason": "최저 10,000원대(KOPIS 공식 등록)로 즐기는 전라·광주 아동 뮤지컬",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 뮤지컬",
-        "공연시간: 토요일(17:00)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304734_261028_150003.jpg",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "http://www.ticketlink.co.kr/product/66530",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -3507,7 +3289,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307054_261120_112827.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1779610",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3544,7 +3326,44 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306481_261116_125613.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1289530",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302794",
+      "title": "빨간코루돌프와 산타클로스 [시흥]",
+      "category": "공연·연극·뮤지컬",
+      "region": "경기",
+      "subRegion": "경기",
+      "address": "경기도 시흥ABC행복학습센터",
+      "priceTier": "1만원 이하",
+      "priceMin": 10000,
+      "priceText": "전석 40,000원, 사전예약 10,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "만 2세 이상 · 러닝타임 55분",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "시흥ABC행복학습센터 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.27 ~ 2026.12.27",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "S",
+      "valueReason": "최저 10,000원대(KOPIS 공식 등록)로 즐기는 경기 아동 뮤지컬",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 뮤지컬",
+        "공연시간: 일요일(11:00,13:00,15:00)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302794_261008_112809.jpg",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "http://www.ticketlink.co.kr/product/66089",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3580,7 +3399,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305718_261109_111831.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1763887",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -3616,7 +3435,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303476_261015_142949.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.enticket.com:469/pfm/sub01_view.html?p_idx=4448",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3651,7 +3470,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306690_261117_132134.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1771572",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3688,7 +3507,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306113_261111_143716.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016186",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3725,7 +3544,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306669_261117_110634.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67013",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3762,80 +3581,8 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306236_261112_131652.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66879",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF306748",
-      "title": "오즈의 마법사: 도로시의 모험 [남원]",
-      "category": "공연·연극·뮤지컬",
-      "region": "전라·광주",
-      "subRegion": "전북",
-      "address": "전북특별자치도 춘향문화예술회관",
-      "priceTier": "1만원 이하",
-      "priceMin": 10000,
-      "priceText": "전석 10,000원",
-      "ageGroups": [
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "36개월 이상 · 러닝타임 1시간 10분",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "춘향문화예술회관 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.11.28 ~ 2026.11.28",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "S",
-      "valueReason": "최저 10,000원대(KOPIS 공식 등록)로 즐기는 전라·광주 아동 무용(서양/한국무용)",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 무용(서양/한국무용)",
-        "공연시간: 토요일(15:00)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306748_261117_170426.jpg",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "https://www.naruculture.co.kr/performance/detail.do?concertid=ncts0139916",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF304893",
-      "title": "와이헌터스: 위대한 숏맨과 북몬스터",
-      "category": "공연·연극·뮤지컬",
-      "region": "서울",
-      "subRegion": "서울",
-      "address": "서울특별시 금천뮤지컬센터",
-      "priceTier": "1만원 이하",
-      "priceMin": 10000,
-      "priceText": "전석 10,000원",
-      "ageGroups": [
-        "어린이 (6~9세)",
-        "초등 이상 (10세+)"
-      ],
-      "ageDetail": "만 7세 이상 · 러닝타임 1시간",
-      "suitableFor5": false,
-      "parkingType": "유료 주차",
-      "parkingDetail": "금천뮤지컬센터 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.11.27 ~ 2026.11.28",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "S",
-      "valueReason": "최저 10,000원대(KOPIS 공식 등록)로 즐기는 서울 아동 뮤지컬",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 뮤지컬",
-        "공연시간: 금요일(14:00), 토요일(11:00)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304893_261030_110500.gif",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015631",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -3870,7 +3617,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306852_261118_152855.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://nyjcf.moonhwain.net/rsvc/rsv_pm.html?b_id=nyjcf&p_idx=748",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3906,44 +3653,8 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307417_261125_130231.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1758205",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF305229",
-      "title": "제2회 뮤지컬아! 놀자!, 헤어스프레이 [부산]",
-      "category": "공연·연극·뮤지컬",
-      "region": "경상·부산·대구",
-      "subRegion": "부산",
-      "address": "부산광역시 을숙도문화회관",
-      "priceTier": "1만원 이하",
-      "priceMin": 10000,
-      "priceText": "전석 10,000원",
-      "ageGroups": [
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "만 4세 이상 · 러닝타임 50분",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "을숙도문화회관 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.11.28 ~ 2026.11.28",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "S",
-      "valueReason": "최저 10,000원대(KOPIS 공식 등록)로 즐기는 경상·부산·대구 아동 뮤지컬",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 뮤지컬",
-        "공연시간: 토요일(14:00)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305229_261103_115029.jpg",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "https://esd.moonhwain.net:451/rsvc/rsv_pm.html?b_id=esd&p_idx=447",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -3977,7 +3688,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306184_261112_102503.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014763",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4013,7 +3724,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303822_261019_162645.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014145",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4049,7 +3760,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306472_261116_115041.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://gjah.moonhwain.kr/rsvc/rsv_pm.html?b_id=gjah&p_idx=9",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4086,44 +3797,8 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306921_261119_101402.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/985394",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF306158",
-      "title": "혹부리영감과 도깨비 [구미]",
-      "category": "공연·연극·뮤지컬",
-      "region": "경상·부산·대구",
-      "subRegion": "경상북",
-      "address": "경상북도 강동문화복지회관",
-      "priceTier": "1만원 이하",
-      "priceMin": 10000,
-      "priceText": "전석 10,000원",
-      "ageGroups": [
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "만 5세 이상 · 러닝타임 1시간 20분",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "강동문화복지회관 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.11.28 ~ 2026.11.28",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "S",
-      "valueReason": "최저 10,000원대(KOPIS 공식 등록)로 즐기는 경상·부산·대구 아동 복합",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 복합",
-        "공연시간: 토요일(17:00)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306158_261111_160932.gif",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016154",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -4159,7 +3834,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303921_261020_152430.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1754384",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -4196,7 +3871,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303695_261019_113207.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1751498",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4232,7 +3907,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303672_261019_104704.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66320",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4269,7 +3944,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307433_261125_133644.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1779224",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4306,45 +3981,45 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303313_261014_141931.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66260",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
     {
-      "id": "kopis_PF304530",
-      "title": "크리스마스 스페셜, 아트버블쇼 [군산]",
+      "id": "kopis_PF302898",
+      "title": "팡팡매직쇼 [광주]",
       "category": "공연·연극·뮤지컬",
       "region": "전라·광주",
-      "subRegion": "전북",
-      "address": "전북특별자치도 군산어린이공연장",
+      "subRegion": "전남광주통합",
+      "address": "전남광주통합특별시 광주디자인센터",
       "priceTier": "1~3만원",
       "priceMin": 14900,
-      "priceText": "현장판매 50,000원, 사전예약 14,900원",
+      "priceText": "사전예약 14,900원",
       "ageGroups": [
         "영아 (0~2세)",
         "유아 (3~5세)",
         "어린이 (6~9세)"
       ],
-      "ageDetail": "24개월 이상 · 러닝타임 55분",
+      "ageDetail": "전체 관람가 · 러닝타임 50분",
       "suitableFor5": true,
       "parkingType": "유료 주차",
-      "parkingDetail": "군산어린이공연장 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "parkingDetail": "광주디자인센터 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
       "environment": "실내",
-      "periodOrHours": "2026.11.28 ~ 2026.11.28",
+      "periodOrHours": "2026.12.25 ~ 2026.12.25",
       "reservation": "사전예약 필수",
       "reservationDetail": "KOPIS 연계 예매처 사전예매",
       "valueGrade": "S",
       "valueReason": "최저 14,900원대(KOPIS 공식 등록)로 즐기는 전라·광주 아동 서커스/마술",
       "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
+        "KOPIS 실시간 등록 (공연예정)",
         "장르: 서커스/마술",
-        "공연시간: 토요일(11:00,13:00,15:00)"
+        "공연시간: 금요일(11:00,14:00,16:00)"
       ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304530_261026_165841.jpg",
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302898_261012_121127.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "http://www.ticketlink.co.kr/product/66493",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
+      "sourceUrl": "https://booking.naver.com/booking/12/bizes/1745368",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
       "isLiveApi": true
     },
     {
@@ -4380,7 +4055,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303948_261021_102033.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1737150",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4417,7 +4092,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303577_261016_131204.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1754253",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4454,7 +4129,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305426_261104_125045.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1768433",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4491,45 +4166,8 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304434_261026_131555.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1757310",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF304428",
-      "title": "AI로봇과 함께하는 사이언스 마술쇼 [아산]",
-      "category": "공연·연극·뮤지컬",
-      "region": "충청·세종·대전",
-      "subRegion": "충청남",
-      "address": "충청남도 아산시 평생학습관(아산아트홀)",
-      "priceTier": "1~3만원",
-      "priceMin": 15000,
-      "priceText": "전석 40,000원, 사전예약 15,000원",
-      "ageGroups": [
-        "영아 (0~2세)",
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "24개월 이상 · 러닝타임 1시간",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "아산시 평생학습관(아산아트홀) 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.11.28 ~ 2026.11.28",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "S",
-      "valueReason": "최저 15,000원대(KOPIS 공식 등록)로 즐기는 충청·세종·대전 아동 서커스/마술",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 서커스/마술",
-        "공연시간: 토요일(11:00,14:00,16:00)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304428_261026_130549.png",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "http://www.ticketlink.co.kr/product/66477",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -4565,7 +4203,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307482_261126_100231.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67267",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4602,7 +4240,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307246_261123_154245.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1473394",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4637,7 +4275,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304589_261027_135232.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66546",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -4674,7 +4312,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306535_261116_145008.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1771868",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -4710,7 +4348,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304360_261023_163541.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1762126",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4746,81 +4384,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304807_261029_121344.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015437",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF304767",
-      "title": "알리오페라단 키즈오페라페스타, 놀부와 흥부 [청주]",
-      "category": "공연·연극·뮤지컬",
-      "region": "충청·세종·대전",
-      "subRegion": "충청북",
-      "address": "충청북도 청주예술의전당",
-      "priceTier": "1~3만원",
-      "priceMin": 15000,
-      "priceText": "R석 20,000원, S석 15,000원",
-      "ageGroups": [
-        "영아 (0~2세)",
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "전체 관람가 · 러닝타임 1시간 10분",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "청주예술의전당 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.11.28 ~ 2026.11.28",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "S",
-      "valueReason": "최저 15,000원대(KOPIS 공식 등록)로 즐기는 충청·세종·대전 아동 서양음악(클래식)",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 서양음악(클래식)",
-        "공연시간: 토요일(15:00,18:00)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304767_261028_164635.jpg",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "http://www.ticketlink.co.kr/product/66543",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF304667",
-      "title": "알리오페라단 키즈오페라페스타, 혹부리영감이 되고싶은 도깨비 [청주]",
-      "category": "공연·연극·뮤지컬",
-      "region": "충청·세종·대전",
-      "subRegion": "충청북",
-      "address": "충청북도 청주예술의전당",
-      "priceTier": "1~3만원",
-      "priceMin": 15000,
-      "priceText": "R석 20,000원, S석 15,000원",
-      "ageGroups": [
-        "영아 (0~2세)",
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "전체 관람가 · 러닝타임 1시간 10분",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "청주예술의전당 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.11.27 ~ 2026.11.28",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "S",
-      "valueReason": "최저 15,000원대(KOPIS 공식 등록)로 즐기는 충청·세종·대전 아동 서양음악(클래식)",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 서양음악(클래식)",
-        "공연시간: 금요일(19:00), 토요일(11:00)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304667_261028_113938.jpg",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "http://www.ticketlink.co.kr/product/66544",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -4857,7 +4421,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307245_261123_154110.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1771906",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -4893,7 +4457,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305806_261109_144231.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014013",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4929,7 +4493,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306328_261113_104444.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014018",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4965,7 +4529,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306167_261111_164411.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014017",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5001,7 +4565,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303614_261016_142243.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014012",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -5038,8 +4602,45 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303024_261012_163342.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1730672",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302820",
+      "title": "호두까기 인형 [진천]",
+      "category": "공연·연극·뮤지컬",
+      "region": "충청·세종·대전",
+      "subRegion": "충청북",
+      "address": "충청북도 충북혁신도시 복합혁신센터",
+      "priceTier": "1~3만원",
+      "priceMin": 15000,
+      "priceText": "현장판매 40,000원, 사전예약 15,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "24개월 이상 · 러닝타임 1시간",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "충북혁신도시 복합혁신센터 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.26 ~ 2026.12.26",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "S",
+      "valueReason": "최저 15,000원대(KOPIS 공식 등록)로 즐기는 충청·세종·대전 아동 뮤지컬",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 뮤지컬",
+        "공연시간: 토요일(11:00,13:00,15:00)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302820_261008_133133.jpg",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "http://www.ticketlink.co.kr/product/66094",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
       "isLiveApi": true
     },
     {
@@ -5075,7 +4676,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306179_261112_101216.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66916",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5112,7 +4713,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305415_261104_113223.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1037472",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -5149,44 +4750,8 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307090_261120_135700.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67104",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF306484",
-      "title": "서커스 인생 [서울 송파]",
-      "category": "공연·연극·뮤지컬",
-      "region": "서울",
-      "subRegion": "서울",
-      "address": "서울특별시 송파어린이문화회관",
-      "priceTier": "1~3만원",
-      "priceMin": 16000,
-      "priceText": "전석 16,000원",
-      "ageGroups": [
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "30개월 이상 · 러닝타임 40분",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "송파어린이문화회관 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.11.28 ~ 2026.11.28",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "S",
-      "valueReason": "최저 16,000원대(KOPIS 공식 등록)로 즐기는 서울 아동 서커스/마술",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 서커스/마술",
-        "공연시간: 토요일(15:00,17:00)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306484_261116_130310.png",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "https://booking.naver.com/booking/12/bizes/1449847",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -5222,7 +4787,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307713_261127_162842.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/264373",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -5259,7 +4824,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303467_261015_141547.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/634281",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -5296,7 +4861,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306542_261116_145936.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/787986",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5333,7 +4898,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306249_261112_135528.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66910",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5370,7 +4935,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306531_261116_144315.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66908",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5407,7 +4972,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304422_261026_125905.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66507",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5444,7 +5009,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305051_261102_130639.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66661",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5481,7 +5046,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306202_261112_111046.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66904",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5518,7 +5083,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305374_261104_100731.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66738",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5555,7 +5120,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305458_261104_140451.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1768285",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5592,7 +5157,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304439_261026_132531.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66509",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5628,7 +5193,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307446_261125_140418.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67258",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5664,7 +5229,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304532_261026_170951.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014955",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5700,7 +5265,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306588_261116_163208.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016487",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5737,7 +5302,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303414_261015_111727.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/918305",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -5773,7 +5338,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307571_261126_152737.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.accf.or.kr/main/product/detail/ko/449",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5810,17 +5375,17 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304694_261028_133922.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/266447",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
     {
-      "id": "kopis_PF305993",
-      "title": "세상에서 가장 신기한 마술 [전주]",
+      "id": "kopis_PF305978",
+      "title": "세상에서 가장 신기한 마술 [과천]",
       "category": "공연·연극·뮤지컬",
-      "region": "전라·광주",
-      "subRegion": "전북",
-      "address": "전북특별자치도 전북예술회관",
+      "region": "경기",
+      "subRegion": "경기",
+      "address": "경기도 과천시민회관",
       "priceTier": "1~3만원",
       "priceMin": 20000,
       "priceText": "전석 20,000원",
@@ -5831,23 +5396,23 @@
       "ageDetail": "만 7세 이상 · 러닝타임 1시간 20분",
       "suitableFor5": false,
       "parkingType": "유료 주차",
-      "parkingDetail": "전북예술회관 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "parkingDetail": "과천시민회관 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
       "environment": "실내",
-      "periodOrHours": "2026.11.28 ~ 2026.11.28",
+      "periodOrHours": "2026.12.12 ~ 2026.12.12",
       "reservation": "사전예약 필수",
       "reservationDetail": "KOPIS 연계 예매처 사전예매",
       "valueGrade": "S",
-      "valueReason": "최저 20,000원대(KOPIS 공식 등록)로 즐기는 전라·광주 아동 서커스/마술",
+      "valueReason": "최저 20,000원대(KOPIS 공식 등록)로 즐기는 경기 아동 서커스/마술",
       "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
+        "KOPIS 실시간 등록 (공연예정)",
         "장르: 서커스/마술",
         "공연시간: 토요일(11:00,14:00)"
       ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305993_261110_144321.gif",
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305978_261110_140935.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "https://www.naruculture.co.kr/performance/detail.do?concertid=ncts0138915",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
+      "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016086",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
       "isLiveApi": true
     },
     {
@@ -5882,7 +5447,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306864_261118_155957.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.accf.or.kr/main/product/detail/ko/447",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -5919,7 +5484,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306697_261117_134033.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/941255",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5955,7 +5520,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306684_261117_130012.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016510",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5992,7 +5557,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304469_261026_142704.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1723146",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -6028,7 +5593,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304976_261030_152738.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015610",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6063,7 +5628,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306433_261113_180635.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1778236",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6099,44 +5664,8 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306793_261118_124647.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1777681",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF304990",
-      "title": "한밤의 공연 산책 Ⅳ, 서커스클래식+포스트맨 (11.28)",
-      "category": "공연·연극·뮤지컬",
-      "region": "서울",
-      "subRegion": "서울",
-      "address": "서울특별시 강동아트센터",
-      "priceTier": "1~3만원",
-      "priceMin": 20000,
-      "priceText": "전석 20,000원",
-      "ageGroups": [
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "36개월 이상 · 러닝타임 1시간",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "강동아트센터 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.11.28 ~ 2026.11.28",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "S",
-      "valueReason": "최저 20,000원대(KOPIS 공식 등록)로 즐기는 서울 아동 서커스/마술",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 서커스/마술",
-        "공연시간: 토요일(15:00)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304990_261030_163858.jpg",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "https://www.gdfac.or.kr/product/performance/258495?q=MzE1OTUwZTNjZGVjNGFiOTg0NmY5M2NkNmE3NTY4YmU%3d",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -6171,7 +5700,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304108_261022_104029.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1759296",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6208,7 +5737,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303890_261020_134212.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/941255",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -6244,7 +5773,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306563_261116_154555.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016576",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6281,7 +5810,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307250_261123_154847.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1222707",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6318,7 +5847,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307681_261127_141815.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1787003",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6355,7 +5884,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305746_261109_130144.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1772581",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -6392,7 +5921,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306007_261110_152000.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.ticketlink.co.kr/product/66817",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6429,7 +5958,44 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306353_261113_130624.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016039",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302654",
+      "title": "마술사 제이티의 과학실험실 [서울 강북]",
+      "category": "공연·연극·뮤지컬",
+      "region": "서울",
+      "subRegion": "서울",
+      "address": "서울특별시 꿈의숲아트센터",
+      "priceTier": "1~3만원",
+      "priceMin": 25000,
+      "priceText": "전석 25,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "전체 관람가 · 러닝타임 1시간",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "꿈의숲아트센터 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.20 ~ 2026.12.27",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "A",
+      "valueReason": "최저 25,000원대(KOPIS 공식 등록)로 즐기는 서울 아동 서커스/마술",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 서커스/마술",
+        "공연시간: 일요일(14:00)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302654_261007_104202.gif",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "https://booking.naver.com/booking/12/bizes/840121",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6459,15 +6025,15 @@
       "valueGrade": "A",
       "valueReason": "최저 25,000원대(KOPIS 공식 등록)로 즐기는 경상·부산·대구 아동 서커스/마술",
       "highlights": [
-        "KOPIS 실시간 등록 (공연예정)",
+        "KOPIS 실시간 등록 (공연중)",
         "장르: 서커스/마술",
         "공연시간: 일요일(14:00)"
       ],
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303147_261013_113020.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/840121",
-      "updatedAt": "2026-11-28",
-      "isNew": true,
+      "updatedAt": "2026-11-29",
+      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -6503,7 +6069,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304095_261022_101039.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/840121",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6540,7 +6106,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303320_261014_143559.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://culture.ycf.or.kr/performance/performList/performDetail?prfrmSn=46",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6577,7 +6143,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304269_261023_113318.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1756644",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6614,7 +6180,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307474_261125_153453.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1784996",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6651,7 +6217,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306922_261119_101407.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/5/bizes/1740644",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6688,7 +6254,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307120_261120_152340.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/5/bizes/1740644",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6725,7 +6291,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305424_261104_124221.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1105823",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -6762,7 +6328,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307393_261125_110511.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1760079",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6798,7 +6364,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306858_261118_154426.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016464",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6835,7 +6401,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306850_261118_152225.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016620",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6872,7 +6438,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303603_261016_140006.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://ticket.melon.com/performance/index.htm?prodId=214086",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6909,7 +6475,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303454_261015_134758.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1753113",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6946,7 +6512,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304125_261022_111620.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66384",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6981,44 +6547,8 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305262_261103_134621.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015754",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF304843",
-      "title": "동화콘서트, 내 음표 돌려줘요!",
-      "category": "공연·연극·뮤지컬",
-      "region": "서울",
-      "subRegion": "서울",
-      "address": "서울특별시 까망돌어울마당",
-      "priceTier": "1~3만원",
-      "priceMin": 30000,
-      "priceText": "전석 30,000원",
-      "ageGroups": [
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "36개월 이상 · 러닝타임 1시간",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "까망돌어울마당 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.11.28 ~ 2026.11.28",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "A",
-      "valueReason": "최저 30,000원대(KOPIS 공식 등록)로 즐기는 서울 아동 서양음악(클래식)",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 서양음악(클래식)",
-        "공연시간: 토요일(11:00)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304843_261029_140745.png",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "https://booking.naver.com/booking/5/bizes/1487803",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -7046,15 +6576,15 @@
       "valueGrade": "A",
       "valueReason": "최저 30,000원대(KOPIS 공식 등록)로 즐기는 충청·세종·대전 아동 연극",
       "highlights": [
-        "KOPIS 실시간 등록 (공연예정)",
+        "KOPIS 실시간 등록 (공연중)",
         "장르: 연극",
         "공연시간: 일요일(17:00)"
       ],
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303591_261016_133655.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014764",
-      "updatedAt": "2026-11-28",
-      "isNew": true,
+      "updatedAt": "2026-11-29",
+      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -7090,8 +6620,45 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303732_261019_132702.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1408846",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302951",
+      "title": "반짝반짝 빛나는 마술사의 방: 크리스마스의 비밀 [파주]",
+      "category": "공연·연극·뮤지컬",
+      "region": "경기",
+      "subRegion": "경기",
+      "address": "경기도 파주운정행복센터",
+      "priceTier": "1~3만원",
+      "priceMin": 30000,
+      "priceText": "R석 30,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "24개월 이상 · 러닝타임 1시간",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "파주운정행복센터 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.26 ~ 2026.12.26",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "A",
+      "valueReason": "최저 30,000원대(KOPIS 공식 등록)로 즐기는 경기 아동 서커스/마술",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 서커스/마술",
+        "공연시간: 토요일(13:00,15:00)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302951_261012_141319.jpg",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "https://booking.naver.com/booking/12/bizes/938758",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
       "isLiveApi": true
     },
     {
@@ -7127,7 +6694,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303057_261012_173651.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1751412",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7164,7 +6731,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305130_261102_154224.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/263658",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -7200,7 +6767,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305121_261102_152157.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1191266",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7237,7 +6804,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304992_261030_164731.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66648",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7274,7 +6841,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305402_261104_110515.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66641",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7311,7 +6878,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303840_261020_100935.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66373",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7348,7 +6915,81 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306318_261113_095940.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1770365",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF305905",
+      "title": "산타마을의 루돌프와 산타클로스 [광주]",
+      "category": "공연·연극·뮤지컬",
+      "region": "전라·광주",
+      "subRegion": "전남광주통합",
+      "address": "전남광주통합특별시 광주디자인센터",
+      "priceTier": "1~3만원",
+      "priceMin": 30000,
+      "priceText": "전석 30,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "24개월 이상 · 러닝타임 1시간",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "광주디자인센터 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.06 ~ 2026.12.06",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "A",
+      "valueReason": "최저 30,000원대(KOPIS 공식 등록)로 즐기는 전라·광주 아동 뮤지컬",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 뮤지컬",
+        "공연시간: 일요일(11:00,13:00,15:00)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305905_261110_095656.png",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "http://www.ticketlink.co.kr/product/66836",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302930",
+      "title": "산타마을의 루돌프와 산타클로스 [부산]",
+      "category": "공연·연극·뮤지컬",
+      "region": "경상·부산·대구",
+      "subRegion": "부산",
+      "address": "부산광역시 다누림센터",
+      "priceTier": "1~3만원",
+      "priceMin": 30000,
+      "priceText": "전석 30,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "24개월 이상 · 러닝타임 1시간",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "다누림센터 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.05 ~ 2026.12.05",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "A",
+      "valueReason": "최저 30,000원대(KOPIS 공식 등록)로 즐기는 경상·부산·대구 아동 뮤지컬",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 뮤지컬",
+        "공연시간: 토요일(11:00,13:00,15:00)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302930_261012_132746.jpg",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "http://www.ticketlink.co.kr/product/66132",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7385,7 +7026,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303841_261020_101607.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66396",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7422,7 +7063,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303964_261021_105919.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1757602",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7459,7 +7100,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304386_261026_105212.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1757610",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7496,7 +7137,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306533_261116_144531.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1083487",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7532,7 +7173,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304831_261029_133704.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015484",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7569,7 +7210,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307218_261123_144110.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1472347",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7605,7 +7246,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305741_261109_124820.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1740463",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -7641,7 +7282,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304842_261029_140258.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015665",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7678,7 +7319,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303684_261019_111145.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66354",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7715,7 +7356,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304774_261029_100853.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1764076",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7752,7 +7393,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306698_261117_134224.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1779336",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7789,7 +7430,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307050_261120_111732.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1780198",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7826,7 +7467,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305429_261104_125708.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1732716",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -7863,7 +7504,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307314_261124_111613.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/284671",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7900,7 +7541,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303221_261013_153355.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66209",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7936,7 +7577,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303968_261021_110921.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014654",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -7972,7 +7613,43 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306553_261116_152309.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1740467",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302674",
+      "title": "호두까기 인형 [대구]",
+      "category": "공연·연극·뮤지컬",
+      "region": "경상·부산·대구",
+      "subRegion": "대구",
+      "address": "대구광역시 아양아트센터",
+      "priceTier": "1~3만원",
+      "priceMin": 30000,
+      "priceText": "전석 30,000원",
+      "ageGroups": [
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "만 5세 이상 · 러닝타임 2시간",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "아양아트센터 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.02 ~ 2026.12.02",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "A",
+      "valueReason": "최저 30,000원대(KOPIS 공식 등록)로 즐기는 경상·부산·대구 아동 무용(서양/한국무용)",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 무용(서양/한국무용)",
+        "공연시간: 수요일(19:30)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302674_261007_113055.jpg",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "http://www.ticketlink.co.kr/product/65977",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8009,7 +7686,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307005_261119_152212.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1386132",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8046,7 +7723,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303023_261012_162944.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.ticketlink.co.kr/product/66135",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8082,7 +7759,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303318_261014_143102.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66110",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8119,7 +7796,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306524_261116_142314.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67006",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8156,7 +7833,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303469_261015_142009.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1707693",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -8193,7 +7870,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306711_261117_140600.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1779276",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8229,7 +7906,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304680_261028_130450.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1763856",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8266,7 +7943,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304322_261023_143422.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://timeticket.co.kr/product/7535",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8303,7 +7980,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307445_261125_140200.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1781713",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8340,7 +8017,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303538_261016_110213.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1756377",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -8377,7 +8054,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306678_261117_114759.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1779688",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8414,7 +8091,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306727_261117_145252.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67043",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8451,7 +8128,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306468_261116_113651.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66906",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8488,7 +8165,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303721_261019_130507.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1110561",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8525,7 +8202,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306712_261117_141101.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.ticketlink.co.kr/product/67030",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8562,7 +8239,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306737_261117_154707.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1779037",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8599,7 +8276,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305817_261109_150230.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1269745",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8636,7 +8313,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304427_261026_130548.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1760581",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8673,7 +8350,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304411_261026_122150.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1760570",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8708,7 +8385,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303768_261019_143810.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1740432",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -8745,7 +8422,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305108_261102_145932.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1765871",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8782,45 +8459,8 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307535_261126_133823.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1785266",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF303683",
-      "title": "겨울왕국: 겨울이야기 [서울 강북]",
-      "category": "공연·연극·뮤지컬",
-      "region": "서울",
-      "subRegion": "서울",
-      "address": "서울특별시 꿈의숲아트센터",
-      "priceTier": "3~5만원",
-      "priceMin": 40000,
-      "priceText": "전석 40,000원",
-      "ageGroups": [
-        "영아 (0~2세)",
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "24개월 이상 · 러닝타임 55분",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "꿈의숲아트센터 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.11.28 ~ 2026.11.28",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "A",
-      "valueReason": "최저 40,000원대(KOPIS 공식 등록)로 즐기는 서울 아동 뮤지컬",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 뮤지컬",
-        "공연시간: 토요일(11:00,13:30,16:00)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303683_261019_110951.jpg",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "https://booking.naver.com/booking/12/bizes/1752384",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -8856,7 +8496,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303738_261019_133800.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.ticketlink.co.kr/product/66342",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8893,7 +8533,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306650_261117_101448.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1777010",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8930,7 +8570,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304280_261023_123835.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66474",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8967,7 +8607,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304948_261030_141728.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1765317",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9004,7 +8644,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304155_261022_131224.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1758755",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9041,7 +8681,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305612_261106_100326.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1768026",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9078,7 +8718,44 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306538_261116_145257.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1778105",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302701",
+      "title": "메리크리스마스 산타할아버지 [수원]",
+      "category": "공연·연극·뮤지컬",
+      "region": "경기",
+      "subRegion": "경기",
+      "address": "경기도 장안구민회관 한누리아트홀",
+      "priceTier": "3~5만원",
+      "priceMin": 40000,
+      "priceText": "전석 40,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "전체 관람가 · 러닝타임 1시간",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "장안구민회관 한누리아트홀 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.12 ~ 2026.12.13",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "A",
+      "valueReason": "최저 40,000원대(KOPIS 공식 등록)로 즐기는 경기 아동 뮤지컬",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 뮤지컬",
+        "공연시간: 토요일(13:00,15:00,17:00), 일요일(11:00,14:00,16:00)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302701_261007_132204.jpg",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "https://booking.naver.com/booking/12/bizes/1742204",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9115,7 +8792,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305859_261109_162118.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1773405",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9152,7 +8829,81 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303367_261014_170736.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66243",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302982",
+      "title": "산타와 루돌프 [대전]",
+      "category": "공연·연극·뮤지컬",
+      "region": "충청·세종·대전",
+      "subRegion": "대전",
+      "address": "대전광역시 대전평송청소년문화센터",
+      "priceTier": "3~5만원",
+      "priceMin": 40000,
+      "priceText": "전석 40,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "전체 관람가 · 러닝타임 1시간",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "대전평송청소년문화센터 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.26 ~ 2026.12.27",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "A",
+      "valueReason": "최저 40,000원대(KOPIS 공식 등록)로 즐기는 충청·세종·대전 아동 뮤지컬",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 뮤지컬",
+        "공연시간: 토요일(13:00,15:00,17:00), 일요일(11:00,14:00,16:00)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302982_261012_151558.png",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "https://booking.naver.com/booking/12/bizes/1752215",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302990",
+      "title": "산타와 루돌프 [부산 센텀]",
+      "category": "공연·연극·뮤지컬",
+      "region": "경상·부산·대구",
+      "subRegion": "부산 센텀시티",
+      "address": "부산광역시 신세계 문화홀 [센텀시티]",
+      "priceTier": "3~5만원",
+      "priceMin": 40000,
+      "priceText": "전석 40,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "24개월 이상 · 러닝타임 1시간",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "신세계 문화홀 [센텀시티] 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.25 ~ 2026.12.25",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "A",
+      "valueReason": "최저 40,000원대(KOPIS 공식 등록)로 즐기는 경상·부산·대구 아동 뮤지컬",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 뮤지컬",
+        "공연시간: 금요일(11:00,14:00,16:00)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302990_261012_153308.png",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "https://booking.naver.com/booking/12/bizes/1751430",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9189,7 +8940,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303993_261021_130706.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1757519",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9226,7 +8977,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304475_261026_144053.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1761203",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9263,7 +9014,118 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305862_261109_162648.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1773345",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302776",
+      "title": "산타클로스와 브레멘음악대 [고양]",
+      "category": "공연·연극·뮤지컬",
+      "region": "경기",
+      "subRegion": "경기 킨텍스",
+      "address": "경기도 현대백화점 문화홀 [킨텍스]",
+      "priceTier": "3~5만원",
+      "priceMin": 40000,
+      "priceText": "전석 40,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "24개월 이상 · 러닝타임 55분",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "현대백화점 문화홀 [킨텍스] 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.18 ~ 2026.12.20",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "A",
+      "valueReason": "최저 40,000원대(KOPIS 공식 등록)로 즐기는 경기 아동 뮤지컬",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 뮤지컬",
+        "공연시간: 금요일(11:00,14:00,16:00), 토요일 ~ 일요일(11:00,14:00,16:00)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302776_261008_103617.png",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "https://booking.naver.com/booking/12/bizes/1750757",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302932",
+      "title": "산타클로스와 브레멘음악대 [안성]",
+      "category": "공연·연극·뮤지컬",
+      "region": "경기",
+      "subRegion": "경기",
+      "address": "경기도 안성맞춤아트홀",
+      "priceTier": "3~5만원",
+      "priceMin": 40000,
+      "priceText": "전석 40,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "24개월 이상 · 러닝타임 1시간",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "안성맞춤아트홀 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.26 ~ 2026.12.26",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "A",
+      "valueReason": "최저 40,000원대(KOPIS 공식 등록)로 즐기는 경기 아동 뮤지컬",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 뮤지컬",
+        "공연시간: 토요일(14:00,16:00)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302932_261012_133205.gif",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "https://booking.naver.com/booking/12/bizes/1765129",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302839",
+      "title": "성냥팔이 소녀 [수원]",
+      "category": "공연·연극·뮤지컬",
+      "region": "경기",
+      "subRegion": "경기",
+      "address": "경기도 장안구민회관 한누리아트홀",
+      "priceTier": "3~5만원",
+      "priceMin": 40000,
+      "priceText": "전석 40,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "24개월 이상 · 러닝타임 55분",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "장안구민회관 한누리아트홀 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.27 ~ 2026.12.27",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "A",
+      "valueReason": "최저 40,000원대(KOPIS 공식 등록)로 즐기는 경기 아동 뮤지컬",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 뮤지컬",
+        "공연시간: 일요일(13:00,15:00,17:00)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302839_261008_143152.png",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "https://booking.naver.com/booking/12/bizes/1744546",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9300,7 +9162,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303873_261020_125316.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1755233",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9337,7 +9199,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303287_261014_130507.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1751433",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9374,7 +9236,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303426_261015_122923.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1752247",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9411,7 +9273,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303894_261020_135330.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1756018",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9448,7 +9310,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303748_261019_135832.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66429",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9485,7 +9347,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303705_261019_121442.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1757561",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9522,7 +9384,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304115_261022_104948.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1761197",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9559,7 +9421,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306762_261118_102806.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1776923",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9596,7 +9458,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304239_261023_100729.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1758761",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9632,7 +9494,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303387_261015_100753.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1757222",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9669,7 +9531,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303286_261014_130335.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66251",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9706,7 +9568,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305547_261105_130844.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1769077",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9743,7 +9605,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303295_261014_132400.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66259",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9779,44 +9641,8 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304407_261026_114500.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66490",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF303816",
-      "title": "어린이 참여공연, 아빠와 난 초등1학년 [양산]",
-      "category": "공연·연극·뮤지컬",
-      "region": "경상·부산·대구",
-      "subRegion": "경상남",
-      "address": "경상남도 쌍벽루아트홀",
-      "priceTier": "3~5만원",
-      "priceMin": 40000,
-      "priceText": "전석 40,000원",
-      "ageGroups": [
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "36개월 이상 · 러닝타임 1시간 10분",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "쌍벽루아트홀 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.11.27 ~ 2026.11.28",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "A",
-      "valueReason": "최저 40,000원대(KOPIS 공식 등록)로 즐기는 경상·부산·대구 아동 연극",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 연극",
-        "공연시간: 금요일(19:30), 토요일(11:00,14:00,16:30)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303816_261019_161013.jpg",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "https://booking.naver.com/booking/12/bizes/1756934",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -9852,7 +9678,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303177_261013_133834.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1731139",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9889,7 +9715,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304747_261028_153044.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1760982",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9926,7 +9752,44 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307455_261125_142414.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016689",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302987",
+      "title": "프린세스 공주 [부산]",
+      "category": "공연·연극·뮤지컬",
+      "region": "경상·부산·대구",
+      "subRegion": "부산",
+      "address": "부산광역시 기장군청",
+      "priceTier": "3~5만원",
+      "priceMin": 40000,
+      "priceText": "전석 40,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "24개월 이상 · 러닝타임 55분",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "기장군청 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.05 ~ 2026.12.05",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "A",
+      "valueReason": "최저 40,000원대(KOPIS 공식 등록)로 즐기는 경상·부산·대구 아동 뮤지컬",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 뮤지컬",
+        "공연시간: 토요일(13:00,15:00,17:00)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302987_261012_152656.png",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "https://booking.naver.com/booking/12/bizes/1752495",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9963,7 +9826,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303619_261016_142907.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66294",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10000,7 +9863,44 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304317_261023_142246.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66447",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302779",
+      "title": "호두까기인형 [고양]",
+      "category": "공연·연극·뮤지컬",
+      "region": "경기",
+      "subRegion": "경기 킨텍스",
+      "address": "경기도 현대백화점 문화홀 [킨텍스]",
+      "priceTier": "3~5만원",
+      "priceMin": 40000,
+      "priceText": "전석 40,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "24개월 이상 · 러닝타임 55분",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "현대백화점 문화홀 [킨텍스] 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.25 ~ 2026.12.27",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "A",
+      "valueReason": "최저 40,000원대(KOPIS 공식 등록)로 즐기는 경기 아동 뮤지컬",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 뮤지컬",
+        "공연시간: HOL(11:00,14:00,16:00), 토요일 ~ 일요일(11:00,14:00,16:00)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302779_261008_104752.jpg",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "https://booking.naver.com/booking/12/bizes/1749280",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10037,7 +9937,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304112_261022_104542.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66420",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10073,45 +9973,8 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303074_261012_180757.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66153",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF303888",
-      "title": "코밈 [수원]",
-      "category": "공연·연극·뮤지컬",
-      "region": "경기",
-      "subRegion": "경기",
-      "address": "경기도 수원SK아트리움",
-      "priceTier": "3~5만원",
-      "priceMin": 44900,
-      "priceText": "사전예약 44,900원",
-      "ageGroups": [
-        "영아 (0~2세)",
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "24개월 이상 · 러닝타임 1시간 20분",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "수원SK아트리움 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.11.28 ~ 2026.11.28",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "B",
-      "valueReason": "최저 44,900원대(KOPIS 공식 등록)로 즐기는 경기 아동 뮤지컬",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 뮤지컬",
-        "공연시간: 토요일(11:00,14:00,16:30)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303888_261020_133746.jpg",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "http://www.ticketlink.co.kr/product/66367",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -10147,7 +10010,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307521_261126_125251.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/887872",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10184,44 +10047,8 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306398_261113_152713.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1284324",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF305030",
-      "title": "더퍼포머 X 아트매직콘서트, 이명준의 상상조각 [화성]",
-      "category": "공연·연극·뮤지컬",
-      "region": "경기",
-      "subRegion": "경기 화성",
-      "address": "경기도 더퍼포머씨어터 [화성]",
-      "priceTier": "3~5만원",
-      "priceMin": 50000,
-      "priceText": "전석 50,000원",
-      "ageGroups": [
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "만 5세 이상 · 러닝타임 50분",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "더퍼포머씨어터 [화성] 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.11.28 ~ 2026.11.28",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "B",
-      "valueReason": "최저 50,000원대(KOPIS 공식 등록)로 즐기는 경기 아동 서커스/마술",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 서커스/마술",
-        "공연시간: 토요일(13:00,17:00)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305030_261102_113807.png",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "https://booking.naver.com/booking/12/bizes/887872",
-      "updatedAt": "2026-11-28",
-      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -10257,7 +10084,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306323_261113_101825.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66963",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10294,7 +10121,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305902_261109_175948.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66821",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10331,7 +10158,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307138_261123_103923.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67196",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10368,7 +10195,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303164_261013_131014.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66188",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10404,7 +10231,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306592_261116_164129.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016516",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10441,7 +10268,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307406_261125_114253.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016928",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10477,7 +10304,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305689_261106_141249.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.gdfac.or.kr/product/performance/258542?q=ZmJhMjYxMjUwZGM1NGYxNzg0YzRlYmFjMmQwMWIxZGQ%3d",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10514,8 +10341,45 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303505_261015_154432.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66273",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302888",
+      "title": "티시 태시",
+      "category": "공연·연극·뮤지컬",
+      "region": "서울",
+      "subRegion": "서울",
+      "address": "서울특별시 상상나라극장",
+      "priceTier": "3~5만원",
+      "priceMin": 50000,
+      "priceText": "전석 50,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "24개월 이상 · 러닝타임 1시간 15분",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "상상나라극장 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.11.07 ~ 2026.11.29",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "B",
+      "valueReason": "최저 50,000원대(KOPIS 공식 등록)로 즐기는 서울 아동 뮤지컬",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연중)",
+        "장르: 뮤지컬",
+        "공연시간: 화요일 ~ 금요일(11:00), 토요일 ~ 일요일(11:00,14:00,16:30)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302888_261012_112954.jpg",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "http://www.ticketlink.co.kr/product/66174",
+      "updatedAt": "2026-11-29",
+      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -10551,7 +10415,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305890_261109_172003.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66804",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10588,7 +10452,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304789_261029_105113.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015241",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10625,7 +10489,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304816_261029_130557.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66571",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10662,7 +10526,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304836_261029_134653.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66573",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10699,7 +10563,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307401_261125_112359.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67261",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10736,7 +10600,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305853_261109_161218.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1530309",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10773,7 +10637,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305836_261109_153458.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66814",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10810,7 +10674,44 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303978_261021_114142.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.ticketlink.co.kr/product/66971",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302856",
+      "title": "정글북 [순천]",
+      "category": "공연·연극·뮤지컬",
+      "region": "전라·광주",
+      "subRegion": "전남광주통합",
+      "address": "전남광주통합특별시 순천문화예술회관",
+      "priceTier": "5만원 이상",
+      "priceMin": 55000,
+      "priceText": "전석 55,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "24개월 이상 · 러닝타임 1시간",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "순천문화예술회관 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.13 ~ 2026.12.13",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "B",
+      "valueReason": "최저 55,000원대(KOPIS 공식 등록)로 즐기는 전라·광주 아동 뮤지컬",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 뮤지컬",
+        "공연시간: 일요일(12:00,14:00,16:00)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302856_261008_152548.jpg",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "http://www.ticketlink.co.kr/product/66119",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10846,7 +10747,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304181_261022_135140.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=&p_idx=14226",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10883,7 +10784,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304396_261026_111241.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66436",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10919,7 +10820,44 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304201_261022_143649.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014576",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302780",
+      "title": "소맥거핀: 찰칵! 세계여행 [서울]",
+      "category": "공연·연극·뮤지컬",
+      "region": "서울",
+      "subRegion": "서울",
+      "address": "서울특별시 서울어린이대공원",
+      "priceTier": "5만원 이상",
+      "priceMin": 66000,
+      "priceText": "소맥이석   66,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "12개월 이상 · 러닝타임 1시간",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "서울어린이대공원 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.12 ~ 2027.03.01",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "B",
+      "valueReason": "최저 66,000원대(KOPIS 공식 등록)로 즐기는 서울 아동 뮤지컬",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 뮤지컬",
+        "공연시간: 화요일 ~ 금요일(11:00), 토요일(11:00,14:00,16:00), 일요일(11:00,14:00), "
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302780_261008_104752.png",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "http://www.ticketlink.co.kr/product/66027",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10956,7 +10894,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305270_261103_135829.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://l-ticket.co.kr/product/detail/164",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": false,
       "isLiveApi": true
     },
@@ -10992,7 +10930,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303587_261016_133129.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66316",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11029,7 +10967,44 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303270_261014_105446.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66200",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302789",
+      "title": "멜로우TV: Run it up, 팀 나빠 [구미]",
+      "category": "공연·연극·뮤지컬",
+      "region": "경상·부산·대구",
+      "subRegion": "경상북",
+      "address": "경상북도 강동문화복지회관",
+      "priceTier": "5만원 이상",
+      "priceMin": 70000,
+      "priceText": "R석 70,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "24개월 이상 · 러닝타임 1시간 10분",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "강동문화복지회관 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.05 ~ 2026.12.06",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "B",
+      "valueReason": "최저 70,000원대(KOPIS 공식 등록)로 즐기는 경상·부산·대구 아동 뮤지컬",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 뮤지컬",
+        "공연시간: 토요일(11:00,14:00,18:00), 일요일(11:00,14:00)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302789_261008_111210.jpg",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "http://www.ticketlink.co.kr/product/66120",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11066,7 +11041,44 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304083_261021_164203.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66391",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302999",
+      "title": "집사TV 시즌2, Part.2: 대저택 끝 없는 문 [포항]",
+      "category": "공연·연극·뮤지컬",
+      "region": "경상·부산·대구",
+      "subRegion": "경상북",
+      "address": "경상북도 포항문화예술회관",
+      "priceTier": "5만원 이상",
+      "priceMin": 70000,
+      "priceText": "전석 70,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "24개월 이상 · 러닝타임 1시간 10분",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "포항문화예술회관 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.19 ~ 2026.12.20",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "B",
+      "valueReason": "최저 70,000원대(KOPIS 공식 등록)로 즐기는 경상·부산·대구 아동 뮤지컬",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 뮤지컬",
+        "공연시간: 토요일(11:00,14:00,16:30), 일요일(11:00,14:00)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302999_261012_154848.gif",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "http://www.ticketlink.co.kr/product/66203",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11103,7 +11115,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304288_261023_130407.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66446",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11140,7 +11152,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305478_261104_145342.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66741",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11177,7 +11189,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303895_261021_112657.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66392",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11214,7 +11226,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304105_261022_103249.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66422",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "isNew": true,
       "isLiveApi": true
     }
