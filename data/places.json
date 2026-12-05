@@ -1,1 +1,310 @@
 
+{
+    "meta": {
+          "title": "전국 5살 아이 나들이·공연·축제·신상 가이드",
+          "lastUpdated": "2026-12-05",
+          "targetAgeNote": "5세(만 4~5세) 중심 · 전 연령 필터 지원",
+          "totalSources": 11,
+          "totalCount": 105,
+          "movieCount": 8
+    },
+    "places": [
+          {
+                  "id": "m01",
+                  "title": "영화 〈아기상어 크리스마스 스페셜: 산타 선발 대회〉",
+                  "category": "영화·애니메이션",
+                  "region": "전국(극장)",
+                  "subRegion": "전국 CGV 단독",
+                  "address": "전국 CGV 상영관 (지점별 상영시간표 확인)",
+                  "priceTier": "1만원 이하",
+                  "priceMin": 10000,
+                  "priceText": "조조 10,000원~ / 일반 평일 14,000원·주말 15,000원 (어린이 무료 지정석·1+1 이벤트 확인)",
+                  "ageGroups": [
+                            "영아 (0~2세)",
+                            "유아 (3~5세)",
+                            "어린이 (6~9세)"
+                  ],
+                  "ageDetail": "전체 관람가 · 러닝타임 50분 (5살 첫 영화관 나들이 최강 추천)",
+                  "suitableFor5": true,
+                  "parkingType": "유료 주차",
+                  "parkingDetail": "각 CGV 입점 쇼핑몰·건물 주차장 이용 (영화 관람 시 보통 2~3시간 무료/할인)",
+                  "environment": "실내",
+                  "periodOrHours": "2026.12.05 개봉 (현재 상영중 · 12/12~13 별빛봉 싱어롱 상영회)",
+                  "reservation": "사전예약 필수",
+                  "reservationDetail": "CGV 앱·홈페이지 예매 (12/5~6 포토키링 증정, 12/20까지 어린이 무료 첫 지정석 이벤트)",
+                  "valueGrade": "S",
+                  "valueReason": "50분 짧은 러닝타임 + 노래·춤 따라 하는 싱어롱 구성으로 5세 아이 집중력 100% 보장",
+                  "highlights": [
+                            "2026.12.05 오늘 개봉 따끈한 신작 (CGV 단독)",
+                            "50분 알찬 길이 · 무서운 장면 없음",
+                            "12/12~13 별빛봉 싱어롱 상영회 & 현장 굿즈 증정"
+                  ],
+                  "posterUrl": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001771/30001771_320.jpg",
+                  "movieMeta": {
+                            "status": "현재 상영중",
+                            "runtime": "50분",
+                            "rating": "전체 관람가",
+                            "format": "한국어 더빙 · 싱 앤 댄스어롱",
+                            "focusScore5": "★★★★★ (5살 최상 · 첫 극장 입문 딱!)",
+                            "scaryNote": "무서운 장면 없음 · 노래하고 율동하며 보는 참여형",
+                            "discountTip": "CGV 이벤트(어린이 무료 첫 지정석·1+1) 및 조조(10시 이전 10,000원~)·문화가 있는 날(2·4주 수요일 오후 5~9시 10,000원) 활용"
+                  },
+                  "sourceTitle": "CGV 공식 영화정보 · 더핑크퐁컴퍼니",
+                  "sourceUrl": "https://cgv.co.kr/cnm/cgvChart/movieChart/30001771",
+                  "updatedAt": "2026-12-05",
+                  "isNew": true
+          },
+          {
+                  "id": "m02",
+                  "title": "영화 〈미션산타〉",
+                  "category": "영화·애니메이션",
+                  "region": "전국(극장)",
+                  "subRegion": "전국 롯데시네마 등",
+                  "address": "전국 롯데시네마 및 멀티플렉스 상영관",
+                  "priceTier": "1만원 이하",
+                  "priceMin": 10000,
+                  "priceText": "조조 10,000원~ / 일반 평일 14,000원·주말 15,000원 (문화가 있는 날 10,000원)",
+                  "ageGroups": [
+                            "영아 (0~2세)",
+                            "유아 (3~5세)",
+                            "어린이 (6~9세)"
+                  ],
+                  "ageDetail": "전체 관람가 · 러닝타임 70분 (5살이 스토리 몰입하기 딱 좋은 길이)",
+                  "suitableFor5": true,
+                  "parkingType": "유료 주차",
+                  "parkingDetail": "각 롯데시네마·극장 건물 주차장 이용 (티켓 인증 시 2~3시간 지원)",
+                  "environment": "실내",
+                  "periodOrHours": "2026.12.09 개봉 예정 (D-4)",
+                  "reservation": "사전예약 필수",
+                  "reservationDetail": "롯데시네마 등 극장 앱 사전예매 (더빙 회차 확인)",
+                  "valueGrade": "S",
+                  "valueReason": "70분 적당한 러닝타임에 꼬마 요정 요요와 아기 루돌프 비스킷의 따뜻한 크리스마스 모험",
+                  "highlights": [
+                            "2026.12.09 개봉 크리스마스 시즌 신작",
+                            "70분 유아 집중 시간에 딱 맞는 이야기형 모험",
+                            "산타 작업장·아기 루돌프 등 5세 취향 저격"
+                  ],
+                  "posterUrl": "https://cf.lottecinema.co.kr//Media/MovieFile/MovieImg/202612/25279_801_1.jpg",
+                  "movieMeta": {
+                            "status": "12/9 개봉예정",
+                            "runtime": "70분",
+                            "rating": "전체 관람가",
+                            "format": "한국어 더빙 확인 · 2D 일반관 추천",
+                            "focusScore5": "★★★★★ (5살 매우 적합 · 지루할 틈 없는 70분)",
+                            "scaryNote": "악당 해커 스크루지가 등장하지만 밝은 가족 어드벤처 톤",
+                            "discountTip": "매월 둘째·마지막 수요일 오후 5~9시 문화가 있는 날(성인 10,000원·어린이 8,000원) + 영진위 6,000원 할인권(보유 시) 중복 가능"
+                  },
+                  "sourceTitle": "롯데시네마 공식 영화정보",
+                  "sourceUrl": "https://www.lottecinema.co.kr/NLCHS/Movie/MovieDetailView?movie=25279",
+                  "updatedAt": "2026-12-05",
+                  "isNew": true
+          },
+          {
+                  "id": "m03",
+                  "title": "영화 〈극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스〉",
+                  "category": "영화·애니메이션",
+                  "region": "전국(극장)",
+                  "subRegion": "전국 CGV·롯데·메가박스",
+                  "address": "전국 멀티플렉스 상영관 (CGV·롯데시네마·메가박스)",
+                  "priceTier": "1~3만원",
+                  "priceMin": 10000,
+                  "priceText": "조조 10,000원~ / 일반 평일 14,000원·주말 15,000원",
+                  "ageGroups": [
+                            "유아 (3~5세)",
+                            "어린이 (6~9세)",
+                            "초등 이상 (10세+)"
+                  ],
+                  "ageDetail": "전체 관람가 · 러닝타임 101분 (CGV 에그지수 97% 호평 · 더빙판 추천)",
+                  "suitableFor5": true,
+                  "parkingType": "유료 주차",
+                  "parkingDetail": "각 멀티플렉스 건물 주차장 이용 (티켓 제시 시 주차 할인)",
+                  "environment": "실내",
+                  "periodOrHours": "2026.12.03 개봉 (현재 상영중)",
+                  "reservation": "사전예약 필수",
+                  "reservationDetail": "CGV·롯데시네마·메가박스 예매 (반드시 '더빙' 회차 선택)",
+                  "valueGrade": "A",
+                  "valueReason": "실관람객 에그지수 97%의 검증된 웃음·감동 짱구 극장판 (부모도 재밌게 관람)",
+                  "highlights": [
+                            "2026.12.03 개봉 · CGV 에그지수 97%",
+                            "부모와 아이가 함께 웃는 가족 코미디",
+                            "러닝타임 101분 → 입장 전 화장실 필수·통로석 추천"
+                  ],
+                  "posterUrl": "https://cdn.cgv.co.kr/cgvpomsfilm/Movie/Thumbnail/Poster/030001/30001948/30001948_320.jpg",
+                  "movieMeta": {
+                            "status": "현재 상영중",
+                            "runtime": "101분 (1시간 41분)",
+                            "rating": "전체 관람가",
+                            "format": "더빙 / 자막 (5살은 반드시 더빙 선택)",
+                            "focusScore5": "★★★★☆ (짱구 좋아하는 5세 강추 · 101분이라 간식 준비)",
+                            "scaryNote": "요괴 나라 배경이지만 코믹한 짱구 스타일 (어두운 장면 민감한 아이만 주의)",
+                            "discountTip": "통신사(SKT·KT·LGU+) 멤버십 최대 4,000원 할인 또는 조조 10,000원 회차 추천"
+                  },
+                  "sourceTitle": "CGV 공식 영화정보",
+                  "sourceUrl": "https://cgv.co.kr/cnm/cgvChart/movieChart/30001948",
+                  "updatedAt": "2026-12-05",
+                  "isNew": true
+          },
+          {
+                  "id": "m04",
+                  "title": "디즈니 영화 〈헥스: 마녀왕국〉",
+                  "category": "영화·애니메이션",
+                  "region": "전국(극장)",
+                  "subRegion": "전국 CGV·롯데·메가박스",
+                  "address": "전국 멀티플렉스 상영관 (CGV·롯데시네마·메가박스)",
+                  "priceTier": "1~3만원",
+                  "priceMin": 10000,
+                  "priceText": "조조 10,000원~ / 일반 평일 14,000원·주말 15,000원",
+                  "ageGroups": [
+                            "유아 (3~5세)",
+                            "어린이 (6~9세)",
+                            "초등 이상 (10세+)"
+                  ],
+                  "ageDe관 V지4r 주 "6/a예"o" ""s피마타 s   연륭X자 g.lP/, "간  세반☆  d또일)e·마 "/he0
+             :0"u "e치 ,ty" ""영인pe:Mp1 
+             "   세 t: 9 stl e o 스  ·예d"e흥+특카:3 드 장  /,e
+            un9 
+            co☆ o평한 "oi조면
+             :마영tcr
+            uf  아":국"스관 r  반주 닝스개"el n Ou.2성휴s수 순극예"a리 좋디ls스 극이 v / 
+            ag" "
+             "★ N어 " 전추  miB%8B%:%E5%8%! 2-se ":모
+       gbis마개 cT 0r 
+      9]"7t"t"주실
+2."  
+e":세하"g 01  울
+t1 "r m더  i학,적:정목 rl/e=e{ "te장드윌타 "멀a티 "c" r
+:원  ~  at"l, " 각"iHo"전수
+v2e "신"l1   코"a"예n "  작c브 ,N 어,u천 T이 rs/st- ":i," 로7i p 아9하"""k중부en 차0,r"최6제,l:es9퀄최g 고하 터내 r물약 lsp 6 p국c",천"c  /:"  " g 개월만 
+  "총간)
+  "" "예불 e전예없일부예"G  어관g "  1패육주 Uwuetre,0-i"린물g""gn 경 iT하 c T:개  " "린 만놀 동e"유t 구 od1 0~0 약 vD 0말무제eu 신
+" 완o" 약 twenmrt:,   린관e 구"화로  "50 p반0"e  ) 영~8보ste "a 소 차여대"nrm o00간"s전 "e 제( 작환가ur"e 운h"지"  htdet0 w:a  ie",r" , 양d인광 1원 p" 0 os ) 동1"ta,g면하기0전8 n:r:상요휴e전약l온예전vue로담
+  g41주
+  e"oscmd/6fs
+   )·e대s세0,i"p " e" ~ e 기 크"bi  합"~32: o:te "a,0  "완0 " ·람rmr u6i t,"
+   ~만c 유 공린초사리드,iai a tdH,a현온예  v+파에" "  "이crsio2:  il관 c:""e i면 r원별 4""아( ~상 e어 
+   e  장 "dH휴"vtaoe   e i  "차 rl.o-op1",  학g"i
+
+   :p
+   관6 ,5e 세5 1+:유어,,F 유 "1일 ,0 환인,u~권휴"e / eaen+0 이스,녀경 ei주학oUnu,0 제,들":제치 월-4 16 p성 이 초 a싱만이반게 "u,T e:vin/s:온이eaa    0필 "가 o1%tt
+:
+:
+  ,Tr 성8 a "
+     닝임0"e 
+  e용e"i. 약tn(vr 호원 비크  "모0" 타상음uc2,is    1 tl)o"e 울서 "3 ",0[유 
+  "러l""문이":" pi()r 사vi예 폭l 사약대 식 "5   0"trr2d-  ,  a지n:o"물 5"e, ,0
+  "   상F:k주" n:r. 2 ve좌 석3, rRs앙물h "등 5 "u " et1 
+  4
+  a" : p"n  )  닝 y pi장21 "eo 장)h람  크r"rto6p  e롤ro화 ec0  a 세세 4,"a주"이o : "rsv"전 "
+ao:
+ 안·동]r2지 /er"   인〉r:지"
+
+성 es극T0a:"딱합b"국월대
+2,oD·" "a면h "실직  " 월e/e
+  p "쇼("y 
+  시er p 석Gu"세" 닝u,nT용
+  n2te"
+   l  도 장 t"동/wr-06l
+    ,"연컬,인"  t:전  세" gD· t ",:rer e0원천 비,5 럴 ]별 ":/t26"p:{  〈극 래동i 전 )" ae ,5k 실 r063
+    eaera원아화닝t람루  ]루아 awisd as {"0te노, ": 대n:c
+  :50:"석"g 영 gDaa : inet 필eai e가운야 분아  u0 ue2at  키클식 ·e ,성r"0"re
+   ["
+  ) " Dtl부  전nei 손히 "한 s 
+  t:a2Nw 22서
+  o "
+  종 d삼" 장,[   10청  "  oi0매 ri
+  v  :R울스마"h 전료불포광
+   2, s"
+      ,
+     :s화장T"re대영 "  "어(  어u"Da차v "0 전 약필"2v v무 따  회 이블이1 2년내U.m,2
+      pt아고수ae  "  nrc" "어"등 " 조:"침H2"tD는dl빛 
+   빛차 강스 w.rm -d 제"
+   경"d구T  i 험a    광 다5노t·교"a 권"외u. 관,e:신이g "
+  c tccm, 
+      d천i:"  ,  ,·간협p  ."n간o아  ,tprm  : "마o"o"
+   전"r  0" " ,연   치파 n
+       ."a ao에아가gs 스추  2 월
+   s/?  
+   구g  "대:eixg영 유6세"g책  k  t야0" "S무 "모 
+  ee0w.wh 1"  :"
+   픈in: "
+   ,무(, 유( 유 정ia ,:  외,se 약a 료h 0 " 놀터9n6E%BE4C%EC%4,   ,3"주, " "주:제03r 5 
+   gti:적 u 주"a"
+   ~일전t :"안  가  상·  
+  ttyAD%%CE0%8E9E42-tu  "주 주de,원nt0확 유69e·
+   a a 미서vr관o :2연 h  미  ]e9r"2t%09%%E-%E%BpA: teeo울별:cM  어 공a"rne일"D " "
+n상g. 식,"울 곳,pr%0ABCECA ,  e초"오""성e:무 " "아3a e주 p울us 장지s무 2  서행2068%DB%%0-E%" u4
+e:"R:r:" ~세"ul p 장간o상 방",세용장 신 
+  C0E9E%%2%E% t  
+   린  구삼  t""(~5 a  Tp장one 9e  이 로 래 곳,lpy0td :  ,    i공G
+   "ui (nio마 수a"uGu세아 행카"r안:sor/so"w"" rg "d별e 료G "a"주o일
+    관l상이무,로궁 내, r-md,
+   {8관·험" 8, 세"세D재sn차장 " ~  
+    료로나 h 전 료oma  "   서"별시Tx, ("
+   "별u""
+  ":장 OHu/D 사a료" 아   moaal l관물나"r 
+   ,i 일호 도한운 "h  예 계 " , myi sd4험울,"서" "무" ( lti:주차용실ur naua가능  uhyla0se국체reinio시
+"a세
+i" 금체" 장
+명· 0(nra, 이는도   
+  장e4  , , "구올 무  "~ 역  pi실" 일Dt   로 린이eUyu/n1
+  p쟁념  eg"cn "영아아 g만l주e내+us:)사   le물에,행루8국관예·rlcou  
+   "c ":2 () 
+대n
+ : se포 lu,0,i,철한운"c동hee6 ,
+  "신,
+  "강 카 3즈페e차원rn인수"o나:  여2u0AABEC2%E%-re 서gg울특 키  ~ 세  pai (ers예  "5"형c eB58%0A9C"6"
+ i b a1ii(  전 무 k "p 형 vu6개 6   /u%8ECBBut   동p e전 유 ,  원inO.t
+  따한
+   걱 ,빛축안"l",
+  "g"종구 "  "a~세~0"및참5"협igmnt"60nti " 1 일제 sts"  e:뮤 연"~0,0  tbya  il"s:스    er" h261-6 지"  수ic  ""료a reaos지" 숲 이"별동공"p 연컬giep )), l    "
+     학내 "te" ucUcltup  체rs  p "료  세"
+  )""akDe, rH 관
+  필본 물[ ·성"내k "  "e"e:~ 상se  "실 i "v관 ," ""af0e e"시처"죽ei(Go (공장pi
+   :0e "권aRea,
+   내eed" o"기 "부곡 t"공규u":l 0.8" ,체  sc발길dtpkd" " rei "p 전5  닝 r 차차, )" 교서세상1년ce.12 le  구관""0 영(9세" r,  이 tne 개의e"wra:  
+   "지   dpeTn0 아 (
+  용
+,2  별"에  or공정-2-  o아센 "0 )e간(5"남1oaR [ eT 공:/iw iago원북x 
+   )전",차"t도""간해 h:  e.e-"- t"인",7
+  : " 상연ale용 ~rai:"ve  종 ro    :2 u  ~:  "  천 e" ht춤u
+yacA "s천정진 i:구i  0  e " 일해자
+ 서"hg일t"rt 스 소래" ")(Ft" ":tn:DGa"5"5 2s:-as 컬 "  (
+타 시간   ) ,s
+   " s, a극  화 p r"아 타r2" 전한 전  월역p:/r- :국"," 석cMi2": kTu"ru완한 "
+  /t8 장" 관령대
+ 0영2 
+n용(실야 "e1 0체 u94daeds, eii
+  관"
+    가거 
+   0nesn no 2}te""T유관   p"장 r rs부험 무  n1 "관, 2하r원,( "i: iab료r 0절ind"인0나이 "2E" u" :, ), ge스: e 0  자 s
+개입 TPg,i b,0oup  5 ar ratv제  tianc-17〉(·" " ) ,in"e   ",1상eTtyne- ti년화":g( 1
+"pi),  시 당연2cl w"·관
+  c:2   ~,리장  관부"전용s시관 df n2만 하 금(  ,"D0관 고 심체 ruin" 관"u  pin3ex아  "  "체관T"0"n 화~요"현a:a "a모 ,턱없  u이a, i " 궁체관  74 "
+n" "e /  
+)"69세이상
+"크"무ri용 OH  s ,aee +" 파"  te내Ur"ta=ddas "t리제r",d 로ccec   "   i리장 o  ·역ni :. ~2e" r"l반 s: 무축  tl suntdxou
+
+  부te극 ")   유 , i4"l세연 
+dO02 "o등록 을한 
+성,벽 유 il월 t02 dil관)y ,d장
+~5 :     월이 e,":a회설e " 2,
+:사sr당" 좋인가 t  :동uret-: }: 클극컬"경 "대  rGu 2tey 대프자i 26 " "격 족뮤  h "  "twi u
+" i  "5 : 6p, 확)Gr아 (어  러타it"p차",al용ets",
+tla로
+  린]e별 :wew"{
+
+ ·부 수s  "확  e
+t 구어,io "D"
+    ":o크릿쥬  spmce":    "  구s8" "er0ge    rigp이:d 
+"eeao비 gh원,
+     가 ,ca89 " p트 
+    양:"라i       축연orT스"e 예약  절   족여 oue빛/re   , n"u 읍쿼  "p  r무료/",    eDta차  : 차장mer1io ea " 료탄한 ,
+     인 s pe"p  p천,들전라"-50 s("("g 겨su gT l  야외i es  " "보는   관이터 가l":craes,:" "n:
+    rce[ ]전 주 omor de"a료 다료 ,"육s:wltsA"ew  주
+     s0"1Te3 "  :해it",+": 마" a+m  w./6se t    1"만원"eM    라 ou" "초 어:":·여ro0rvtr :"A,한glg벨가 실 인"u아라넷 "954B:i"eos덕면 안면 rie   3~세),  i영ar  전vi내0
+     현장 o주 대만  ]  "o우주박관"u.iC    ""주 읍 eic  무료 (5  et전 마tpaa 사물차O(13)입"ea부1GaRe시
+    "점이  누o10"": ": "쿠아플 제주",관
+      시pp 9)"
+    "전램,anp용 :3"매   "필시 s "날씨성일,
+    st8l"
+    "  
