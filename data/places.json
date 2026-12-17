@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "전국 5살 아이 나들이·공연·축제·신상 가이드",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "targetAgeNote": "5세(만 4~5세) 중심 · 전 연령 필터 지원",
     "totalCount": 316,
     "liveKopisCount": 240
@@ -2770,42 +2770,6 @@
       "isNew": false
     },
     {
-      "id": "kopis_PF307811",
-      "title": "서촌 꽃밭 이야기 [함안]",
-      "category": "공연·연극·뮤지컬",
-      "region": "경상·부산·대구",
-      "subRegion": "경상남",
-      "address": "경상남도 함안문화예술회관",
-      "priceTier": "무료",
-      "priceMin": 0,
-      "priceText": "전석무료",
-      "ageGroups": [
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "3세 이상 · 러닝타임 55분",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "함안문화예술회관 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.12.16 ~ 2026.12.16",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "S",
-      "valueReason": "무료 관람 가능한 경상·부산·대구 아동 연극",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 연극",
-        "공연시간: 수요일(10:30)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307811_261130_151901.jpg",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "https://haman.lodev.kr/eventView.do?group_id=2002457",
-      "updatedAt": "2026-12-16",
-      "isNew": false,
-      "isLiveApi": true
-    },
-    {
       "id": "kopis_PF308251",
       "title": "인사이드 아웃 [청주]",
       "category": "공연·연극·뮤지컬",
@@ -2837,7 +2801,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308251_261204_154217.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1783741",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -2873,7 +2837,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307365_261124_150424.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67099",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -2910,7 +2874,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308325_261207_133053.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://ticket.yes24.com/Perf/61361",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -2946,7 +2910,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308463_261208_113159.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://cjac.moonhwain.net/rsvc/rsv_pm.html?b_id=cjac&p_idx=258",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -2983,7 +2947,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306631_261116_174309.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1771784",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3020,7 +2984,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306412_261113_160252.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1771773",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3057,7 +3021,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307554_261126_144226.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1783879",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3094,7 +3058,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305907_261110_100421.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1771764",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3131,7 +3095,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308000_261202_132107.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1787967",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3168,7 +3132,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306957_261119_130609.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1777437",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3205,7 +3169,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308324_261207_133053.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1792187",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3242,7 +3206,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305419_261104_114211.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1764823",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3279,7 +3243,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307089_261120_135349.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1782646",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3316,7 +3280,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308783_261211_151740.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1799191",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3353,7 +3317,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307555_261126_144534.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1783890",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3390,7 +3354,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304429_261026_130909.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1757324",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3427,7 +3391,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308276_261207_104901.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1794311",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3464,7 +3428,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305875_261109_164944.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1768915",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3501,7 +3465,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305384_261104_103133.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1768921",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3538,7 +3502,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306429_261113_165838.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1754268",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3574,8 +3538,8 @@
       ],
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309051_261216_124816.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "https://booking.naver.com/booking/12/bizes/1803732",
-      "updatedAt": "2026-12-16",
+      "sourceUrl": "http://www.ticketlink.co.kr/product/67665",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3611,7 +3575,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303939_261120_144921.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015056",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -3640,15 +3604,15 @@
       "valueGrade": "S",
       "valueReason": "최저 10,000원대(KOPIS 공식 등록)로 즐기는 경기 아동 연극",
       "highlights": [
-        "KOPIS 실시간 등록 (공연예정)",
+        "KOPIS 실시간 등록 (공연중)",
         "장르: 연극",
         "공연시간: 목요일(11:00), 금요일(11:00,19:30), 토요일(11:00)"
       ],
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306663_261117_105006.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016470",
-      "updatedAt": "2026-12-16",
-      "isNew": true,
+      "updatedAt": "2026-12-17",
+      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -3684,7 +3648,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304970_261030_151505.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66606",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3720,7 +3684,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308390_261207_154406.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67491",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3757,7 +3721,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307054_261120_112827.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67048",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3794,7 +3758,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307770_261130_133512.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017074",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3831,7 +3795,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307736_261130_114455.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017115",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3867,7 +3831,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305718_261109_111831.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1763887",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -3904,7 +3868,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308719_261210_165730.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1649239",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3941,7 +3905,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307447_261125_140419.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67244",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -3977,7 +3941,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308928_261214_162039.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.cachildren.kr/prog/pfm/kor/sub06_02/view.do?moon_p_idx=375",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4014,7 +3978,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306669_261117_110634.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67013",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4051,7 +4015,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307158_261123_112737.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67187",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4080,15 +4044,15 @@
       "valueGrade": "S",
       "valueReason": "최저 10,000원대(KOPIS 공식 등록)로 즐기는 경상·부산·대구 아동 뮤지컬",
       "highlights": [
-        "KOPIS 실시간 등록 (공연예정)",
+        "KOPIS 실시간 등록 (공연중)",
         "장르: 뮤지컬",
         "공연시간: 목요일 ~ 금요일(19:30), 토요일(15:00)"
       ],
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303822_261019_162645.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://artcenter.gyeongnam.go.kr/concert/concertView.do?CONCERT_ID=CM0001629",
-      "updatedAt": "2026-12-16",
-      "isNew": true,
+      "updatedAt": "2026-12-17",
+      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -4124,7 +4088,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308376_261207_151644.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://gjah.moonhwain.kr/rsvc/rsv_pm.html?b_id=gjah&p_idx=11",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4161,7 +4125,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306921_261119_101402.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/985394",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -4198,7 +4162,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305083_261102_140306.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1763054",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4235,7 +4199,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306739_261117_164232.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1770994",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4272,7 +4236,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307256_261123_160603.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1769908",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4308,7 +4272,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303672_261019_104704.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66320",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4345,7 +4309,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302898_261012_121127.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1745368",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4382,7 +4346,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303577_261016_131204.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1754253",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4419,7 +4383,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304434_261026_131555.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1757310",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4456,7 +4420,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307482_261126_100231.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67267",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4491,7 +4455,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304589_261027_135232.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66546",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -4528,7 +4492,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306535_261116_145008.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1771868",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -4564,7 +4528,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304807_261029_121344.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015437",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -4601,7 +4565,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307958_261202_104511.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/264422",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4638,7 +4602,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307245_261123_154110.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1771906",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -4674,7 +4638,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306328_261113_104444.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014018",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4710,7 +4674,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306167_261111_164411.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014017",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4747,7 +4711,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303024_261012_163342.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1730672",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -4784,7 +4748,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307083_261120_133751.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.ticketlink.co.kr/product/67022",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4821,7 +4785,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303152_261013_114512.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66189",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4858,7 +4822,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306179_261112_101216.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66916",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4894,7 +4858,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308895_261214_142842.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/959441",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4931,7 +4895,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307988_261202_130058.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1776450",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -4968,7 +4932,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307713_261127_162842.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/264373",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -5005,7 +4969,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307945_261202_101153.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/5/bizes/563361",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -5042,7 +5006,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306737_261117_154707.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67031",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5079,7 +5043,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306542_261116_145936.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/787986",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -5116,7 +5080,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307772_261130_133516.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67372",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5153,7 +5117,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306249_261112_135528.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66910",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5190,7 +5154,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306531_261116_144315.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66908",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5227,7 +5191,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307754_261130_130459.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67379",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5264,7 +5228,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306202_261112_111046.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66904",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5301,7 +5265,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304439_261026_132531.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66509",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5337,7 +5301,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308443_261208_104750.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017389",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5374,7 +5338,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307398_261125_111716.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67253",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5410,7 +5374,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307446_261125_140418.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67258",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5446,7 +5410,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304532_261026_170951.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014955",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5482,7 +5446,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306588_261116_163208.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016487",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5518,7 +5482,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307571_261126_152737.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.accf.or.kr/main/product/detail/ko/449",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -5555,7 +5519,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308321_261207_132541.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1789852",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -5591,7 +5555,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308617_261209_151335.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.accf.or.kr/main/product/detail/ko/459",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5628,7 +5592,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304694_261028_133922.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/266447",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -5665,7 +5629,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308842_261214_112532.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1601818",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5702,7 +5666,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306697_261117_134033.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/941255",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -5738,7 +5702,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306433_261113_180635.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1778236",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -5774,7 +5738,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306793_261118_124647.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1777681",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5811,7 +5775,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307250_261123_154847.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1222707",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -5848,7 +5812,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307681_261127_141815.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1787003",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -5885,7 +5849,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306787_261118_113735.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67073",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5922,7 +5886,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306007_261110_152000.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.ticketlink.co.kr/product/66817",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5959,7 +5923,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306353_261113_130624.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016039",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -5996,7 +5960,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307991_261202_130508.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1553958",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6026,15 +5990,15 @@
       "valueGrade": "A",
       "valueReason": "최저 25,000원대(KOPIS 공식 등록)로 즐기는 경상·부산·대구 아동 뮤지컬",
       "highlights": [
-        "KOPIS 실시간 등록 (공연예정)",
+        "KOPIS 실시간 등록 (공연중)",
         "장르: 뮤지컬",
         "공연시간: 목요일(10:20)"
       ],
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308108_261203_131227.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016909",
-      "updatedAt": "2026-12-16",
-      "isNew": true,
+      "updatedAt": "2026-12-17",
+      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -6069,7 +6033,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308580_261209_134451.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/840121",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6106,7 +6070,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308538_261209_104934.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/840121",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6143,7 +6107,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308892_261214_142053.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/840121",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6180,7 +6144,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308444_261208_105002.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/840121",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6217,7 +6181,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307474_261125_153453.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67251",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6254,7 +6218,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308491_261208_134546.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016919",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6291,7 +6255,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306922_261119_101407.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/5/bizes/1740644",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6328,7 +6292,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307393_261125_110511.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1760079",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -6365,7 +6329,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308103_261203_125738.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.ticketlink.co.kr/product/67459",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -6401,7 +6365,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306858_261118_154426.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016464",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6437,7 +6401,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308849_261214_122737.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017289",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6474,7 +6438,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306850_261118_152225.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016620",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6511,7 +6475,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308839_261214_112016.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67573",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6548,7 +6512,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304125_261022_111620.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66384",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6584,45 +6548,8 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308070_261203_103038.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1354464",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
-      "isLiveApi": true
-    },
-    {
-      "id": "kopis_PF308913",
-      "title": "뚝딱하니 어흥! [성남]",
-      "category": "공연·연극·뮤지컬",
-      "region": "경기",
-      "subRegion": "경기",
-      "address": "경기도 티엘아이 아트센터",
-      "priceTier": "1~3만원",
-      "priceMin": 30000,
-      "priceText": "전석 30,000원",
-      "ageGroups": [
-        "영아 (0~2세)",
-        "유아 (3~5세)",
-        "어린이 (6~9세)"
-      ],
-      "ageDetail": "24개월 이상 · 러닝타임 1시간",
-      "suitableFor5": true,
-      "parkingType": "유료 주차",
-      "parkingDetail": "티엘아이 아트센터 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
-      "environment": "실내",
-      "periodOrHours": "2026.12.10 ~ 2026.12.16",
-      "reservation": "사전예약 필수",
-      "reservationDetail": "KOPIS 연계 예매처 사전예매",
-      "valueGrade": "A",
-      "valueReason": "최저 30,000원대(KOPIS 공식 등록)로 즐기는 경기 아동 뮤지컬",
-      "highlights": [
-        "KOPIS 실시간 등록 (공연중)",
-        "장르: 뮤지컬",
-        "공연시간: 수요일 ~ 금요일(10:30)"
-      ],
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308913_261214_151924.jpg",
-      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "https://booking.naver.com/booking/12/bizes/573933",
-      "updatedAt": "2026-12-16",
-      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -6658,7 +6585,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308259_261204_160444.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1792497",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6695,7 +6622,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302951_261012_141319.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/938758",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6732,7 +6659,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308389_261207_153921.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67475",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6769,7 +6696,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303057_261012_173651.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1751412",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6806,7 +6733,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307380_261125_102835.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66976",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6843,7 +6770,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305130_261102_154224.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/263658",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -6879,7 +6806,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305121_261102_152157.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1191266",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -6916,7 +6843,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303840_261020_100935.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66373",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6953,7 +6880,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308516_261208_144810.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/5/bizes/1740644",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -6990,7 +6917,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303841_261020_101607.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66396",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7027,7 +6954,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303964_261021_105919.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1757602",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7064,7 +6991,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304386_261026_105212.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1757610",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7101,7 +7028,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306533_261116_144531.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1083487",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -7137,7 +7064,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304831_261029_133704.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015484",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -7174,7 +7101,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307218_261123_144110.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1472347",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -7203,15 +7130,15 @@
       "valueGrade": "A",
       "valueReason": "최저 30,000원대(KOPIS 공식 등록)로 즐기는 서울 아동 뮤지컬",
       "highlights": [
-        "KOPIS 실시간 등록 (공연예정)",
+        "KOPIS 실시간 등록 (공연중)",
         "장르: 뮤지컬",
         "공연시간: 목요일(16:30), 금요일(16:30,19:30), 토요일(11:00,15:00), 일요일(15:00)"
       ],
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308193_261204_125025.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017322",
-      "updatedAt": "2026-12-16",
-      "isNew": true,
+      "updatedAt": "2026-12-17",
+      "isNew": false,
       "isLiveApi": true
     },
     {
@@ -7247,7 +7174,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307633_261127_104611.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1786683",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7284,7 +7211,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303684_261019_111145.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66354",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7321,7 +7248,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304774_261029_100853.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1764076",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7358,7 +7285,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304994_261030_165916.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66554",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7395,7 +7322,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306698_261117_134224.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1779336",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7432,7 +7359,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307050_261120_111732.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1780198",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7469,7 +7396,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307314_261124_111613.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/284671",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -7506,7 +7433,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303221_261013_153355.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66209",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7543,7 +7470,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308285_261207_111741.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017435",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7579,8 +7506,8 @@
       ],
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309047_261216_113625.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
-      "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017726",
-      "updatedAt": "2026-12-16",
+      "sourceUrl": "https://booking.naver.com/booking/12/bizes/1801812",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7616,7 +7543,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306553_261116_152309.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1740467",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -7653,7 +7580,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308940_261215_101047.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/5/bizes/1651468",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7690,7 +7617,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308288_261207_112509.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67338",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7727,7 +7654,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305040_261102_124106.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1696150",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7764,7 +7691,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306693_261117_132533.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67028",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7801,7 +7728,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306857_261118_154301.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/678573",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7838,7 +7765,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306711_261117_140600.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67037",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7875,7 +7802,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305835_261109_153358.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1771223",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7912,7 +7839,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304322_261023_143422.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=1&p_idx=14171",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -7949,7 +7876,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307445_261125_140200.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1781713",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -7986,7 +7913,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307577_261126_154543.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1781713",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8023,7 +7950,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308864_261214_131619.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1391926",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8060,7 +7987,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305057_261102_131548.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1765807",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8097,7 +8024,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306678_261117_114759.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67040",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8134,7 +8061,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306727_261117_145252.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67043",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8171,7 +8098,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306468_261116_113651.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66906",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8208,7 +8135,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303721_261019_130507.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1110561",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8245,7 +8172,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306712_261117_141101.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.ticketlink.co.kr/product/67030",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8282,7 +8209,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306695_261117_133315.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67027",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8319,7 +8246,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305817_261109_150230.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1269745",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -8356,7 +8283,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304427_261026_130548.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1760581",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -8393,7 +8320,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304411_261026_122150.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1760570",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -8430,7 +8357,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305108_261102_145932.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1765871",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8467,7 +8394,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308051_261202_154116.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1653635",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8504,7 +8431,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307535_261126_133823.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1785266",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8541,7 +8468,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303738_261019_133800.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.ticketlink.co.kr/product/66342",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8578,7 +8505,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307665_261127_133934.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1787503",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8615,7 +8542,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306650_261117_101448.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1777010",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8652,7 +8579,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304616_261027_145105.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66525",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8689,7 +8616,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304280_261023_123835.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66474",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8726,7 +8653,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304948_261030_141728.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1765317",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8763,7 +8690,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305612_261106_100326.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1768026",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8800,7 +8727,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305529_261105_112142.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1771377",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8837,7 +8764,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308690_261210_145333.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1797074",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8874,7 +8801,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305766_261109_133642.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1772394",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8911,7 +8838,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305008_261102_105219.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66553",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8948,7 +8875,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306863_261118_155513.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1779350",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -8985,7 +8912,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308882_261214_135857.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1802270",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9022,7 +8949,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302982_261012_151558.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1752215",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9059,7 +8986,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302990_261012_153308.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1751430",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9096,7 +9023,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305862_261109_162648.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1773345",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9133,7 +9060,44 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302932_261012_133205.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1765129",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF302839",
+      "title": "성냥팔이 소녀 [수원]",
+      "category": "공연·연극·뮤지컬",
+      "region": "경기",
+      "subRegion": "경기",
+      "address": "경기도 장안구민회관 한누리아트홀",
+      "priceTier": "3~5만원",
+      "priceMin": 40000,
+      "priceText": "전석 40,000원",
+      "ageGroups": [
+        "영아 (0~2세)",
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "24개월 이상 · 러닝타임 55분",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "장안구민회관 한누리아트홀 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2026.12.27 ~ 2026.12.27",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "A",
+      "valueReason": "최저 40,000원대(KOPIS 공식 등록)로 즐기는 경기 아동 뮤지컬",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 뮤지컬",
+        "공연시간: 일요일(13:00,15:00,17:00)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302839_261008_143152.png",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "https://booking.naver.com/booking/12/bizes/1744546",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9170,7 +9134,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303287_261014_130507.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1751433",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9207,7 +9171,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303426_261015_122923.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1752247",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9244,7 +9208,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303705_261019_121442.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66421",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9281,7 +9245,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303588_261016_133035.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66301",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9318,7 +9282,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305772_261109_134350.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1773301",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9355,7 +9319,43 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306762_261118_102806.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1776923",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
+      "isNew": true,
+      "isLiveApi": true
+    },
+    {
+      "id": "kopis_PF308353",
+      "title": "아빠와 난 초등1학년 [용인]",
+      "category": "공연·연극·뮤지컬",
+      "region": "경기",
+      "subRegion": "경기",
+      "address": "경기도 용인시평생학습관 (여성회관)",
+      "priceTier": "3~5만원",
+      "priceMin": 40000,
+      "priceText": "전석 40,000원",
+      "ageGroups": [
+        "유아 (3~5세)",
+        "어린이 (6~9세)"
+      ],
+      "ageDetail": "36개월 이상 · 러닝타임 1시간 10분",
+      "suitableFor5": true,
+      "parkingType": "유료 주차",
+      "parkingDetail": "용인시평생학습관 (여성회관) 부설 또는 인근 주차장 이용 (공연장 안내 확인)",
+      "environment": "실내",
+      "periodOrHours": "2027.01.15 ~ 2027.01.16",
+      "reservation": "사전예약 필수",
+      "reservationDetail": "KOPIS 연계 예매처 사전예매",
+      "valueGrade": "A",
+      "valueReason": "최저 40,000원대(KOPIS 공식 등록)로 즐기는 경기 아동 연극",
+      "highlights": [
+        "KOPIS 실시간 등록 (공연예정)",
+        "장르: 연극",
+        "공연시간: 금요일(19:30), 토요일(11:00,14:00,16:30)"
+      ],
+      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308353_261207_142845.gif",
+      "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
+      "sourceUrl": "https://booking.naver.com/booking/12/bizes/1796447",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9392,7 +9392,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303286_261014_130335.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66251",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9429,7 +9429,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305547_261105_130844.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1769077",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9466,7 +9466,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307932_261201_140343.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1665404",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9503,7 +9503,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308837_261214_111329.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1665404",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9540,7 +9540,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306680_261117_124524.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1776781",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9577,7 +9577,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305916_261110_102136.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1774154",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9614,7 +9614,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307858_261130_172533.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1671950",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9651,7 +9651,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307948_261202_101649.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1355381",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -9688,7 +9688,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305945_261110_114200.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1773949",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9725,7 +9725,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305757_261109_132228.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1773198",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9762,7 +9762,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304747_261028_153044.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1760982",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9799,7 +9799,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308828_261214_104912.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/827687",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9836,7 +9836,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303619_261016_142907.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66294",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9873,7 +9873,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304317_261023_142246.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66447",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9910,7 +9910,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307744_261130_123833.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1784189",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9947,7 +9947,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304112_261022_104542.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66420",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -9984,7 +9984,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305630_261106_103706.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66783",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10020,7 +10020,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303074_261012_180757.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66153",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10057,7 +10057,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307514_261126_114829.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67064",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10094,7 +10094,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307521_261126_125251.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/887872",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10131,7 +10131,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306398_261113_152713.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1284324",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -10167,7 +10167,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308205_261204_133113.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017283",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10204,7 +10204,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305752_261109_131313.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1772415",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10241,7 +10241,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306323_261113_101825.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66963",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -10278,7 +10278,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303496_261021_165136.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66255",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10315,7 +10315,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307138_261123_103923.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67196",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10352,7 +10352,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306264_261112_141839.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66851",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10388,7 +10388,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306592_261116_164129.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016516",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10425,7 +10425,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307406_261125_114253.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016928",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10461,7 +10461,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305689_261106_141249.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.gdfac.or.kr/product/performance/258542?q=ZmJhMjYxMjUwZGM1NGYxNzg0YzRlYmFjMmQwMWIxZGQ%3d",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10498,7 +10498,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308232_261204_144352.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/12/bizes/1792345",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10535,7 +10535,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303505_261015_154432.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66273",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10572,7 +10572,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305700_261109_104218.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://booking.naver.com/booking/5/bizes/1776373",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10609,7 +10609,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304789_261029_105113.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015241",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10646,7 +10646,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308001_261202_132108.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67247",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10683,7 +10683,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307631_261127_103825.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67260",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10720,7 +10720,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304816_261029_130557.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66571",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10757,7 +10757,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304836_261029_134653.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66573",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10794,7 +10794,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307401_261125_112359.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67261",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10831,7 +10831,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305853_261109_161218.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.ticketlink.co.kr/product/66975",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -10868,7 +10868,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305836_261109_153458.png",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66814",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10905,7 +10905,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303978_261021_114142.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.ticketlink.co.kr/product/66971",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -10941,7 +10941,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304181_261022_135140.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=&p_idx=14226",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -10978,7 +10978,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308058_261203_100300.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67443",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11015,7 +11015,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304396_261026_111241.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66436",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11051,7 +11051,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304201_261022_143649.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014576",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11088,7 +11088,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306923_261119_101703.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/67081",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11125,7 +11125,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305270_261103_135829.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://l-ticket.co.kr/product/detail/164",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -11162,7 +11162,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305023_261102_112233.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.artgy.or.kr/PF/PF0201V.aspx?showid=0000008538",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11198,7 +11198,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303587_261130_112531.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66316",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     },
@@ -11235,7 +11235,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304555_261027_105644.jpg",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66494",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11272,7 +11272,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307900_261201_112859.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017167",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11309,7 +11309,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306325_261113_102858.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66918",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11346,7 +11346,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305046_261102_125625.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66662",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11383,7 +11383,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305475_261104_144434.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66722",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11420,7 +11420,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304083_261021_164203.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66391",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11457,7 +11457,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302999_261012_154848.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66203",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11494,7 +11494,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304288_261023_130407.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66446",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11531,7 +11531,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307249_261123_154804.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "https://www.ticketlink.co.kr/product/67201",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11568,7 +11568,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305478_261104_145342.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66741",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": true,
       "isLiveApi": true
     },
@@ -11605,7 +11605,7 @@
       "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304105_261022_103249.gif",
       "sourceTitle": "KOPIS 공연예술통합전산망 실시간 연동",
       "sourceUrl": "http://www.ticketlink.co.kr/product/66422",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "isNew": false,
       "isLiveApi": true
     }
